@@ -6,7 +6,7 @@ Routes (GET, POST, DELETE) with validations, search and pagination functionaliti
 
 Logging to console
 
-Global Exception handler
+Global Exception Handler
 
 Authorization with JWT token
 
