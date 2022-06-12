@@ -8,10 +8,6 @@ Logging to console
 
 Global Exception handler
 
-Validation
-
-Pagination
-
 Authorization with JWT token
 
 ## Additional Info
