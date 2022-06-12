@@ -2,7 +2,7 @@
 Helmet shop, protect your head when riding either motorcycle or bicycle.
 
 ## Functionalities
-Routes (get, post, delete) with validations, search and pagination functionalities for database tables Users, UserUseCases, Brands, Categories, CartItems, Orders, Products, ProductsCategories.
+Routes (GET, POST, DELETE) with validations, search and pagination functionalities for database tables Users, Brands, Categories, CartItems, Orders, Products, ProductsCategories + PUT for UserUseCases.
 
 Logging to console
 
