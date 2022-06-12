@@ -12,6 +12,7 @@ Authorization with JWT token
 
 ## Additional Info
 Only fake email is sent after registration
+Database script is in root
 
 ## Database Diagram
 ![diagram](https://user-images.githubusercontent.com/29668022/173234570-4ef4abfb-7d4a-4c8d-b088-4de37d258e34.png)
